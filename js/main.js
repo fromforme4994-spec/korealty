@@ -465,12 +465,22 @@
     const modalMedia = $(".proj-modal__media", modal);
     modalImg.addEventListener("error", () => { modalMedia.hidden = true; });
 
+    /* 모달의 <img> 는 하나를 계속 쓴다. src 만 바꾸면 브라우저(크롬)는 새 사진이
+       다 받아질 때까지 이전 현장 사진을 그대로 그려 둔다 — 그래서 현장을 누를
+       때마다 직전 현장 사진이 먼저 보이다가 바뀌었다. 열 때마다 사진을 감추고
+       (is-loading), 새 사진이 load 된 뒤에야 보여 준다. */
+    modalImg.addEventListener("load", () => modalMedia.classList.remove("is-loading"));
+
     function openModal(p) {
       if (!p) return;
       modalMedia.hidden = !p.img;
       if (p.img) {
-        modalImg.src = p.img;
+        modalMedia.classList.add("is-loading");
+        modalImg.removeAttribute("src");
         modalImg.alt = `${p.name} 현장 사진`;
+        modalImg.src = p.img;
+        // 이미 받아 둔 사진이면 load 가 바로(또는 이미) 끝나 있다.
+        if (modalImg.complete && modalImg.naturalWidth > 0) modalMedia.classList.remove("is-loading");
       }
       modalStatus.textContent = p.status || "";
       modalStatus.dataset.status = p.status || "";
@@ -504,6 +514,23 @@
       const p = PROJECTS.find((x) => x.no === Number(art.dataset.no));
       openModal(p);
     });
+
+    /* 누르기 전에 미리 받아 둔다. 마우스를 올리거나 초점이 오는 순간부터 사진을
+       받기 시작하면, 누를 즈음에는 대부분 도착해 있어 사진이 바로 뜬다.
+       (터치 화면은 누르는 순간이 곧 시작이라 이 효과가 없다.) */
+    const warmed = new Set();
+    function warm(e) {
+      const el = e.target.closest && e.target.closest("[data-no], [data-proj-open]");
+      if (!el) return;
+      const no = Number(el.dataset.no || el.dataset.projOpen);
+      if (warmed.has(no)) return;
+      const p = PROJECTS.find((x) => x.no === no);
+      if (!p || !p.img) return;
+      warmed.add(no);
+      new Image().src = p.img;
+    }
+    document.addEventListener("pointerover", warm);
+    document.addEventListener("focusin", warm);
 
     /* 실적 목록 밖(대표 현장 커버플로우)에서도 같은 사진 모달을 연다.
        목록은 필터를 걸면 다시 그려지므로, 그 바깥 요소는 여기서 따로 받는다. */
