@@ -406,11 +406,18 @@
     const count = $("[data-count]");
     const cats = ["전체", "오피스텔", "주거시설", "상업시설", "조합", "오피스"];
 
+    /* 한 장의 마크업으로 두 모양을 만든다. 넓은 화면(701px~)에서는 사진 카드 —
+       평소엔 사진과 이름, 마우스를 올리면 .proj__info 가 아래에서 올라온다.
+       좁은 화면에서는 사진 쪽을 감추고 .proj__info 를 그대로 정보 카드로 쓴다.
+       같은 자료를 두 번 적지 않으려고 정보는 .proj__info 하나뿐이고,
+       사진 쪽 요소(img·뱃지·번호·캡션)는 보조라 aria-hidden 이다.
+       tools/build-portfolio.py 의 card() 와 같아야 한다. */
     function card(p) {
+      const no = String(p.no).padStart(2, "0");
       return `
         <article class="proj rise is-in" data-cat="${p.cat}" data-no="${p.no}" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
-            <span class="proj__no num">NO. ${String(p.no).padStart(2, "0")}</span>
+          <div class="proj__info">
+            <span class="proj__no num">NO. ${no}</span>
             <span class="proj__type">${p.type}</span>
             <h3>${p.name}</h3>
             <dl>
@@ -420,10 +427,15 @@
               <dt>시공사</dt><dd>${p.builder}</dd>
               <dt>사업기간</dt><dd>${p.period}</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="${p.img}" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">${p.status}</span>
+          <span class="proj__idx num" aria-hidden="true">NO. ${no}</span>
+          <div class="proj__cap" aria-hidden="true"><small>${p.type}</small><b>${p.name}</b></div>
         </article>`;
     }
 
@@ -499,11 +511,25 @@
       if (lastFocus) lastFocus.focus();
     }
 
+    /* 마우스 올림이 없는 넓은 화면(태블릿)에서는 올림 대신 누름으로 정보를 연다.
+       첫 누름은 정보 패널을 열고, 열려 있는 카드를 다시 누르면 사진 창이 열린다. */
+    const tapToReveal = window.matchMedia("(min-width: 701px) and (hover: none)");
+    const closeOpenCards = (except) =>
+      $$(".proj.is-open", board).forEach((x) => { if (x !== except) x.classList.remove("is-open"); });
+
     board.addEventListener("click", (e) => {
       const art = e.target.closest("[data-no]");
       if (!art) return;
+      if (tapToReveal.matches && !art.classList.contains("is-open")) {
+        closeOpenCards(art);
+        art.classList.add("is-open");
+        return;
+      }
       const p = PROJECTS.find((x) => x.no === Number(art.dataset.no));
       openModal(p);
+    });
+    document.addEventListener("click", (e) => {
+      if (tapToReveal.matches && !e.target.closest(".proj")) closeOpenCards(null);
     });
 
     board.addEventListener("keydown", (e) => {

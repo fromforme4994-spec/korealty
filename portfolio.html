@@ -22,7 +22,7 @@
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=def091a5">
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png?v=a17d6f32">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Pretendard-Bold.woff2?v=bf2ccb80" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Pretendard-Bold.woff2?v=8aed79d2" crossorigin>
 <script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="css/style.css">
 
@@ -385,10 +385,10 @@
       </p>
 
       <h2 class="sr-only">프로젝트 목록</h2>
-      <div class="grid grid--2" data-projects>
+      <div class="grid grid--proj" data-projects>
 <!-- build-portfolio: 아래는 tools/build-portfolio.py가 생성한다. 직접 고치지 말 것. -->
         <article class="proj rise is-in" data-cat="상업시설" data-no="1" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 01</span>
             <span class="proj__type">단지내상가</span>
             <h3>포항한신더휴 펜타시티</h3>
@@ -399,13 +399,18 @@
               <dt>시공사</dt><dd>한신공영</dd>
               <dt>사업기간</dt><dd>2024.12 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/01.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 01</span>
+          <div class="proj__cap" aria-hidden="true"><small>단지내상가</small><b>포항한신더휴 펜타시티</b></div>
         </article>
         <article class="proj rise is-in" data-cat="상업시설" data-no="2" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 02</span>
             <span class="proj__type">단지내상가</span>
             <h3>경산 하양 제일풍경채</h3>
@@ -416,13 +421,18 @@
               <dt>시공사</dt><dd>제일건설</dd>
               <dt>사업기간</dt><dd>2024.04 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/02.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 02</span>
+          <div class="proj__cap" aria-hidden="true"><small>단지내상가</small><b>경산 하양 제일풍경채</b></div>
         </article>
         <article class="proj rise is-in" data-cat="주거시설" data-no="3" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 03</span>
             <span class="proj__type">타운하우스</span>
             <h3>마석 한샘바흐하우스</h3>
@@ -433,13 +443,18 @@
               <dt>시공사</dt><dd>㈜아이리스건설</dd>
               <dt>사업기간</dt><dd>2023.11 ~ 2024.12 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/03.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 03</span>
+          <div class="proj__cap" aria-hidden="true"><small>타운하우스</small><b>마석 한샘바흐하우스</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="4" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 04</span>
             <span class="proj__type">오피스텔 · 근린생활시설</span>
             <h3>운정푸르지오 파크나인</h3>
@@ -450,13 +465,18 @@
               <dt>시공사</dt><dd>대우건설</dd>
               <dt>사업기간</dt><dd>2025.10 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/04.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 04</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 근린생활시설</small><b>운정푸르지오 파크나인</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="5" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 05</span>
             <span class="proj__type">오피스텔 · 공동주택</span>
             <h3>까치산역 SJ라벨라</h3>
@@ -467,13 +487,18 @@
               <dt>시공사</dt><dd>㈜대양종합건설</dd>
               <dt>사업기간</dt><dd>2022.07 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/05.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 05</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 공동주택</small><b>까치산역 SJ라벨라</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="6" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 06</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>영등포 에버그린스타</h3>
@@ -484,13 +509,18 @@
               <dt>시공사</dt><dd>㈜세종주택건설</dd>
               <dt>사업기간</dt><dd>2022.01 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/06.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 06</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>영등포 에버그린스타</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="7" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 07</span>
             <span class="proj__type">오피스텔 · 공동주택</span>
             <h3>화양동 위너스힐</h3>
@@ -501,13 +531,18 @@
               <dt>시공사</dt><dd>㈜상조건설</dd>
               <dt>사업기간</dt><dd>2022.02 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/07.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 07</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 공동주택</small><b>화양동 위너스힐</b></div>
         </article>
         <article class="proj rise is-in" data-cat="상업시설" data-no="8" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 08</span>
             <span class="proj__type">상업시설</span>
             <h3>DS프라자</h3>
@@ -518,13 +553,18 @@
               <dt>시공사</dt><dd>㈜동서프라임</dd>
               <dt>사업기간</dt><dd>2021.08 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/08.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 08</span>
+          <div class="proj__cap" aria-hidden="true"><small>상업시설</small><b>DS프라자</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="9" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 09</span>
             <span class="proj__type">오피스텔 · 근린생활시설</span>
             <h3>수유역 더 오페라</h3>
@@ -535,13 +575,18 @@
               <dt>시공사</dt><dd>㈜상조건설</dd>
               <dt>사업기간</dt><dd>2022.02 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/09.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 09</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 근린생활시설</small><b>수유역 더 오페라</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스" data-no="10" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 10</span>
             <span class="proj__type">공유오피스</span>
             <h3>웍앤콕</h3>
@@ -552,13 +597,18 @@
               <dt>시공사</dt><dd>㈜르본씨앤디</dd>
               <dt>사업기간</dt><dd>현재 운영중</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/10.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 10</span>
+          <div class="proj__cap" aria-hidden="true"><small>공유오피스</small><b>웍앤콕</b></div>
         </article>
         <article class="proj rise is-in" data-cat="주거시설" data-no="11" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 11</span>
             <span class="proj__type">공동주택</span>
             <h3>이튼브라운</h3>
@@ -569,13 +619,18 @@
               <dt>시공사</dt><dd>대명건설주택㈜</dd>
               <dt>사업기간</dt><dd>2022.05 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/11.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 11</span>
+          <div class="proj__cap" aria-hidden="true"><small>공동주택</small><b>이튼브라운</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="12" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 12</span>
             <span class="proj__type">오피스텔 · 공동주택</span>
             <h3>한가람 더원</h3>
@@ -586,13 +641,18 @@
               <dt>시공사</dt><dd>㈜한가람종합건설</dd>
               <dt>사업기간</dt><dd>2021.11 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/12.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 12</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 공동주택</small><b>한가람 더원</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="13" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 13</span>
             <span class="proj__type">오피스텔 · 공동주택</span>
             <h3>스톤 엘리시온 역삼</h3>
@@ -603,13 +663,18 @@
               <dt>시공사</dt><dd>㈜SL건설개발, 글로벌종합건설</dd>
               <dt>사업기간</dt><dd>2020.12 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/13.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 13</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 공동주택</small><b>스톤 엘리시온 역삼</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="14" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 14</span>
             <span class="proj__type">오피스텔</span>
             <h3>강남 헤븐리치 더 써밋</h3>
@@ -620,13 +685,18 @@
               <dt>시공사</dt><dd>㈜태건종합건설</dd>
               <dt>사업기간</dt><dd>2020.12 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/14.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 14</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔</small><b>강남 헤븐리치 더 써밋</b></div>
         </article>
         <article class="proj rise is-in" data-cat="조합" data-no="15" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 15</span>
             <span class="proj__type">지역주택조합</span>
             <h3>일산 월드 메르디앙</h3>
@@ -637,13 +707,18 @@
               <dt>시공사</dt><dd>월드메르디앙</dd>
               <dt>사업기간</dt><dd>2020.06 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/15.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 15</span>
+          <div class="proj__cap" aria-hidden="true"><small>지역주택조합</small><b>일산 월드 메르디앙</b></div>
         </article>
         <article class="proj rise is-in" data-cat="조합" data-no="16" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 16</span>
             <span class="proj__type">지역주택조합</span>
             <h3>김포 고촌 대우이안</h3>
@@ -654,13 +729,18 @@
               <dt>시공사</dt><dd>대우이안</dd>
               <dt>사업기간</dt><dd>2019.06 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/16.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 16</span>
+          <div class="proj__cap" aria-hidden="true"><small>지역주택조합</small><b>김포 고촌 대우이안</b></div>
         </article>
         <article class="proj rise is-in" data-cat="상업시설" data-no="17" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 17</span>
             <span class="proj__type">상업시설 · 섹션오피스</span>
             <h3>마곡 퀸즈파크9 문화복합시설</h3>
@@ -671,13 +751,18 @@
               <dt>시공사</dt><dd>문영종합건설</dd>
               <dt>사업기간</dt><dd>2017.04 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/17.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 17</span>
+          <div class="proj__cap" aria-hidden="true"><small>상업시설 · 섹션오피스</small><b>마곡 퀸즈파크9 문화복합시설</b></div>
         </article>
         <article class="proj rise is-in" data-cat="상업시설" data-no="18" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 18</span>
             <span class="proj__type">상업시설 · 섹션오피스</span>
             <h3>마곡 퀸즈파크10</h3>
@@ -688,13 +773,18 @@
               <dt>시공사</dt><dd>문영종합개발</dd>
               <dt>사업기간</dt><dd>2018.04 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/18.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 18</span>
+          <div class="proj__cap" aria-hidden="true"><small>상업시설 · 섹션오피스</small><b>마곡 퀸즈파크10</b></div>
         </article>
         <article class="proj rise is-in" data-cat="주거시설" data-no="19" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 19</span>
             <span class="proj__type">분양 아파트</span>
             <h3>라온프라이빗 보령</h3>
@@ -705,13 +795,18 @@
               <dt>시공사</dt><dd>라온건설</dd>
               <dt>사업기간</dt><dd>2015.05 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/19.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 19</span>
+          <div class="proj__cap" aria-hidden="true"><small>분양 아파트</small><b>라온프라이빗 보령</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="20" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 20</span>
             <span class="proj__type">오피스텔 · 근린생활시설</span>
             <h3>마곡 대명투웨니퍼스트</h3>
@@ -722,13 +817,18 @@
               <dt>시공사</dt><dd>㈜대명21</dd>
               <dt>사업기간</dt><dd>2015.05 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/20.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 20</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 근린생활시설</small><b>마곡 대명투웨니퍼스트</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="21" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 21</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>응암 아네스트Ⅲ</h3>
@@ -739,13 +839,18 @@
               <dt>시공사</dt><dd>㈜종인이앤씨</dd>
               <dt>사업기간</dt><dd>2014.10 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/21.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 21</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>응암 아네스트Ⅲ</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="22" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 22</span>
             <span class="proj__type">오피스텔 · 근린생활시설</span>
             <h3>상암월드시티</h3>
@@ -756,13 +861,18 @@
               <dt>시공사</dt><dd>㈜창성건설</dd>
               <dt>사업기간</dt><dd>2014.07 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/22.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 22</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 근린생활시설</small><b>상암월드시티</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="23" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 23</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>여의도시티아이</h3>
@@ -773,13 +883,18 @@
               <dt>시공사</dt><dd>㈜고운씨티아이</dd>
               <dt>사업기간</dt><dd>2013.12 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/23.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 23</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>여의도시티아이</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="24" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 24</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>방학동 퍼스티안</h3>
@@ -790,13 +905,18 @@
               <dt>시공사</dt><dd>대호IP종합건설㈜</dd>
               <dt>사업기간</dt><dd>2013.03 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/24.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 24</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>방학동 퍼스티안</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="25" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 25</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>창동 WALLGA타워</h3>
@@ -807,13 +927,18 @@
               <dt>시공사</dt><dd>㈜경운종합건설</dd>
               <dt>사업기간</dt><dd>2013.11 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/25.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 25</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>창동 WALLGA타워</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="26" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 26</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>주안 명주아르디에</h3>
@@ -824,13 +949,18 @@
               <dt>시공사</dt><dd>명주산업개발㈜</dd>
               <dt>사업기간</dt><dd>2012.09 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/26.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 26</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>주안 명주아르디에</b></div>
         </article>
         <article class="proj rise is-in" data-cat="오피스텔" data-no="27" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 27</span>
             <span class="proj__type">오피스텔 · 도시형생활주택</span>
             <h3>신도림 하나세인스톤</h3>
@@ -841,13 +971,18 @@
               <dt>시공사</dt><dd>㈜하나종합개발</dd>
               <dt>사업기간</dt><dd>2011.03 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/27.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 27</span>
+          <div class="proj__cap" aria-hidden="true"><small>오피스텔 · 도시형생활주택</small><b>신도림 하나세인스톤</b></div>
         </article>
         <article class="proj rise is-in" data-cat="상업시설" data-no="28" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
+          <div class="proj__info">
             <span class="proj__no num">NO. 28</span>
             <span class="proj__type">근린생활시설</span>
             <h3>천왕동 에이스프라자</h3>
@@ -858,10 +993,15 @@
               <dt>시공사</dt><dd>메트로종합건설㈜</dd>
               <dt>사업기간</dt><dd>2012.09 준공</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="assets/img/projects/28.jpg?v=2" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">분양완료</span>
+          <span class="proj__idx num" aria-hidden="true">NO. 28</span>
+          <div class="proj__cap" aria-hidden="true"><small>근린생활시설</small><b>천왕동 에이스프라자</b></div>
         </article>
       <!-- /build-portfolio -->
       </div>

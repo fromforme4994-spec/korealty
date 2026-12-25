@@ -64,9 +64,11 @@ def card(p: dict) -> str:
     scale = e(p["scale"])
     if p.get("up") is not None:
         scale += f" · 지하 {e(p['down'])}층 / 지상 {e(p['up'])}층"
+    no = str(p["no"]).zfill(2)
+    img = e(p.get("img", ""))
     return f"""        <article class="proj rise is-in" data-cat="{e(p['cat'])}" data-no="{e(p['no'])}" tabindex="0" role="button" aria-haspopup="dialog">
-          <div>
-            <span class="proj__no num">NO. {str(p['no']).zfill(2)}</span>
+          <div class="proj__info">
+            <span class="proj__no num">NO. {no}</span>
             <span class="proj__type">{e(p['type'])}</span>
             <h3>{e(p['name'])}</h3>
             <dl>
@@ -76,10 +78,15 @@ def card(p: dict) -> str:
               <dt>시공사</dt><dd>{e(p['builder'])}</dd>
               <dt>사업기간</dt><dd>{e(p['period'])}</dd>
             </dl>
+            <span class="proj__more" aria-hidden="true">사진 크게 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </div>
           <div class="proj__view" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
           </div>
+          <img class="proj__img" src="{img}" alt="" width="854" height="485" loading="lazy" decoding="async" aria-hidden="true">
+          <span class="proj__badge" aria-hidden="true">{e(p.get('status', ''))}</span>
+          <span class="proj__idx num" aria-hidden="true">NO. {no}</span>
+          <div class="proj__cap" aria-hidden="true"><small>{e(p['type'])}</small><b>{e(p['name'])}</b></div>
         </article>"""
 
 
